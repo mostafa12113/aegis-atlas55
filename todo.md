@@ -1,0 +1,165 @@
+# Project TODO
+
+- [x] Define the Olympus Atlas operating-domain architecture and visual system, keeping the project separate from Anubis Guard and preserving Atlas’s GIS-first authorized-use boundary.
+- [x] Create distinct living Olympus visual environments for each Atlas workspace, tied to geographic observation, relationship intelligence, provenance, scenarios, controls, delivery, and readiness.
+- [x] Replace the Atlas single-screen experience with deep-linkable workspaces and persistent route-aware navigation; no primary control may remain decorative or inert.
+- [x] Expand Atlas’s GIS-first enterprise workflows with bounded evidence, risk-scenario, decision, delivery, and readiness controls that do not perform active probing or external mutations.
+- [x] Add an Olympus tenant-activation workbench that validates non-secret authorization, identity, storage, connector, recovery, and release evidence locally and exports an explicit non-activation readiness packet.
+- [x] Wire every visible Olympus report and route-primary control to a bounded action, selection state, local download, navigation, or explicit unavailable prerequisite; remove decorative controls.
+- [x] Add automated and browser verification that primary controls on the routed Atlas workspaces produce a real, visible outcome rather than remaining inert.
+- [x] Browser-verify a primary control on every Olympus workspace—Atlas, Findings, Intelligence, Imports, Reports, Operations, and Readiness—and record each visible bounded outcome.
+- [x] Add targeted automated coverage for command-palette destinations and bounded route-primary control contracts beyond the report workspace.
+- [x] Add automated command-palette destination coverage for every Olympus chamber and a targeted bounded-control contract outside the report workspace before release.
+- [x] Verify responsive route navigation, map interactions, accessibility, visual differentiation, tests, production build, and GitHub synchronization under Salah ELsherif’s identity.
+- [x] Commit and push the final Olympus accessibility, mobile-navigation, test, and release-review changes under Salah ELsherif’s identity; then verify the remote SHA and clean status.
+- [x] Browser-verify mobile route navigation across Olympus workspaces and record visible bounded outcomes in release-review documentation.
+- [x] Perform and document a final Olympus accessibility verification covering keyboard navigation, focus visibility, command-palette access, status announcements, and readable contrast on representative routed screens.
+- [x] Verify live keyboard focus handoff into the Olympus command palette before final release synchronization.
+- [x] Browser-verify visible focus treatment and status announcements on representative Olympus routes, then record the exact observed outcomes.
+
+- [x] Improve Aegis Atlas with carefully scoped visual and interaction enhancements that preserve its established GIS-first workflows and remain separate from Anubis Guard.
+- [x] Add a functional GIS workflow interaction enhancement that improves orientation or analysis usability without changing Aegis Atlas product scope.
+- [x] Validate the improved Aegis Atlas workspace visually in the browser to confirm atmosphere, contrast, map usability, and controls remain readable.
+- [x] Commit and synchronize every verified Aegis Atlas modification under Salah ELsherif’s configured GitHub identity.
+
+- [x] Define typed synthetic assessment data for engagements, scope, sites, cloud regions, providers, domains, hosts, services, dependencies, findings, evidence, audit events, and reports.
+- [x] Build a dark high-density mission-control layout with void-black background, directional warm-gold illumination, restrained rays, lens flares, and high-contrast uppercase display typography.
+- [x] Implement persistent navigation, engagement context, authorization state, safety posture, scope controls, and audit-status indicators.
+- [x] Build an interactive synthetic Earth/local GIS map with selectable layers, markers, clusters, geographic risk concentration, uncertainty rings, map selection, zoom controls, and saved views.
+- [x] Add synchronized asset and relationship intelligence for domains, IPs, services, providers, sites, cloud regions, dependencies, provenance, and confidence.
+- [x] Build a synchronized relationship graph panel that responds to map and asset selections.
+- [x] Implement time filters, observation history, change-over-time comparison, and a timeline playback/control experience.
+- [x] Implement evidence-backed findings with severity, confidence, impact, ownership, remediation, retest state, evidence links, transparent risk factors, and an auditable status workflow.
+- [x] Add engagement scope details for in-scope and excluded targets with a visible synthetic-data and authorized-use boundary.
+- [x] Create an import center supporting simulated GeoJSON, CSV, generic JSON, Nmap XML, and Nuclei JSONL previews, schema validation, and out-of-scope quarantine.
+- [x] Add MITRE ATT&CK tags, coverage visualization, and STIX-compatible relationship/export previews using synthetic data only.
+- [x] Create professional executive, technical, geographic, evidence, and retest report/export views.
+- [x] Implement an analyst-confirmed assistant view that cites selected synthetic workspace evidence, explains risk, drafts report text, and flags likely duplicate records without automatically modifying data.
+- [x] Create secure evidence metadata and object-storage reference patterns without placing evidence bytes in the database.
+- [x] Add database schema, query helpers, tRPC procedures, and UI integrations for core workspace records where persistent storage is appropriate.
+- [x] Add unit tests for import parsing, risk scoring, scope enforcement, and analyst-assistant citation/confirmation behavior.
+- [x] Write GitHub-ready README, architecture notes, authorized-use policy, data model reference, sample data documentation, and contribution/testing guidance.
+- [x] Verify responsive desktop and mobile layouts, accessible contrast, keyboard reachability, and empty/loading/error states.
+- [x] Run type checks and automated tests, inspect runtime logs, visually verify primary screens, and resolve identified defects.
+- [x] Implement persisted saved views and visual clustering behavior in the atlas map.
+- [x] Add real timeline filtering, playback, observation-history drilldown, and change-comparison logic.
+- [x] Build auditable finding status transitions with clear confirmation and local workflow state.
+- [x] Make the import center execute format-specific previews with real validation summaries and remove hardcoded validation results.
+- [x] Implement substantive executive, technical, geographic, evidence, and retest report content with export-ready snapshots.
+- [x] Add cited duplicate-record flagging to the analyst assistant.
+- [x] Integrate persistent workspace records and saved views into core UI flows without compromising the public synthetic-demo experience.
+- [x] Add explicit loading, empty, error, and keyboard-accessible states across all primary workflows.
+- [x] Implement a true timeline comparison mode with per-snapshot drilldown that changes visible workspace data.
+- [x] Add a confirmation step and durable audit-event handoff for finding status transitions.
+- [x] Return explicit per-format schema-validation outcomes from the import preview service.
+- [x] Include duplicate-detection citations in the assistant response payload and render only returned citations.
+- [x] Add a persisted-record loader with synthetic demo fallbacks for assets and findings.
+- [x] Complete loading, empty, error, and focus-state coverage across primary screens.
+- [x] Render the assistant duplicate warning from the returned citation payload rather than hardcoded text.
+- [x] Load persisted findings with a synthetic fallback and wire them into the principal findings and report workflows.
+- [x] Add explicit loading, empty, error, and focus-state coverage for all major views and backend-driven queries.
+- [x] Add explicit loading, error, and empty UI for main mission-control safety, saved-view, and persisted-record queries.
+- [x] Add empty/error states for remaining major views and extend focus-visible treatment to all interactive controls.
+- [x] Add explicit saved-view empty and error states for the authenticated workspace query.
+- [x] Add explicit Surface and Intelligence empty states and verify focus behavior for remaining interactive elements.
+- [x] Create a final checkpoint with every completed item accurately marked before delivery.
+- [x] Replace the illustrative atlas canvas with an interactive Earth-scale map engine featuring pan, zoom, location search, selectable pointers, clustering, and real geographic coordinates for synthetic records.
+- [x] Add switchable compliant basemap modes for streets, satellite imagery, terrain, and dark operational context, with clear source and use-boundary labeling.
+- [x] Add an optional 3D globe/local terrain view with building, area-of-interest, and uncertainty overlays using synthetic assessment records only.
+- [x] Add geospatial intelligence controls for geofences, buffers, distance/line-of-sight context, heatmaps, region aggregation, layers, legends, coordinates, time range, and map drawing/selection.
+- [x] Add satellite, aerial, and remote-sensing workflow placeholders with STAC-style catalog metadata, acquisition time, cloud cover, provenance, annotation, and analyst review state.
+- [x] Add field/indoor/planning workflows for floor-plan overlays, offline packs, observation waypoints, route context, access transitions, and privacy-aware coordinate precision.
+- [x] Expand imports and exports for genuine GeoJSON display, KML/GPX planning interchange, coordinate CSV, STAC item metadata, image annotations, and audit-ready GIS snapshots.
+- [x] Add visible data-source attribution, imagery/date controls, coverage notices, out-of-scope geofence quarantine, and privacy-safe public-demo constraints.
+- [x] Test Earth-map interactions and Earth/local/3D responsive layouts, update documentation, and save a new checkpoint before delivery.
+- [x] Build a dedicated Earth and local GIS operations workspace with interactive satellite, terrain, street, and Earth overview basemaps; selectable pointers; AOI drawing; coordinate readout; dependency lines; risk halos; and GeoJSON export.
+- [x] Add a synthetic STAC-style imagery catalog with acquisition dates, cloud cover, provenance, analyst annotations, coverage notices, and compare-ready temporal selections.
+- [x] Add local-area and indoor planning modules for synthetic floor-plan overlays, access-transition modeling, location-precision controls, safe waypoint observations, and offline-pack planning records.
+- [x] Replace the hardcoded map cluster with dataset-wide dynamic geographic clustering that expands on interaction.
+- [x] Add persisted per-imagery annotation, analyst review status, and temporal comparison state for STAC-style catalog items.
+- [x] Implement visible local floor-plan overlay rendering plus data-backed access-transition and route-planning workflows.
+- [x] Persist safe waypoint and offline-pack planning records with coordinate precision, scope, reviewer, and retention metadata.
+- [x] Implement interactive cluster drill-in that zooms to a grouped asset set and exposes the group members rather than selecting one member only.
+- [x] Load and render persisted STAC items, imagery annotations, analyst review state, and temporal comparison selection back into the catalog.
+- [x] Render a persisted synthetic floor-plan overlay with explicit access-transition nodes and route state rather than a component-local diagram only.
+- [x] Persist actual safe waypoint coordinates and offline-pack records with reviewer, scope, precision, and retention metadata, then reload them into local planning.
+- [x] Add reusable engagement templates, client/project workspace management, role-aware analyst/reviewer/manager permissions, team assignments, and immutable audit views.
+- [x] Build secure evidence intake with object-storage references, file metadata validation, classification, retention state, chain-of-custody fields, malware-scan status placeholders, and evidence-to-finding linkage.
+- [x] Add data-governance controls for scope approval, geofence quarantine, import approval gates, data-origin labels, configurable retention, redaction profiles, export watermarks, and privacy-safe coordinate rounding.
+- [x] Add business-ready portfolio, engagement-health, remediation-program, executive-risk, and utilization dashboards using synthetic demonstration metrics only.
+- [x] Add professional collaboration workflows for analyst tasks, review queues, comments, report approvals, retest sign-off, notifications, and client-ready read-only report sharing patterns.
+- [x] Add production readiness documentation covering deployment, configuration, security model, data lifecycle, operational runbook, pricing and packaging hypotheses, buyer personas, and roadmap.
+- [x] Render persisted STAC and imagery-annotation artifacts as first-class catalog entries and restore saved primary/comparison selections into the imagery controls.
+- [x] Reload persisted waypoint and offline-pack metadata into local-planning controls, including coordinates, reviewer, scope, precision, and retention details.
+- [x] Add explicit evidence retention and comprehensive custody fields to the schema and UI, plus a visible evidence-to-finding linkage flow.
+- [x] Build dedicated synthetic portfolio health, engagement health, remediation program, executive risk, and utilization dashboards.
+- [x] Create distinct synthetic drilldown panels for portfolio health, engagement health, remediation program, executive risk, and utilization, each with substantive metrics and trends.
+- [x] Add loading, empty, and error states plus automated coverage for the business-operations dashboard data and rendering behavior.
+- [x] Add an explicit deployment-configuration guide and versioned product roadmap to the production documentation set.
+- [x] Add broader automated test coverage for map state, geofencing, coordinate precision, imagery metadata validation, role controls, evidence custody, report generation, and export safeguards.
+- [x] Implement and verify coordinate CSV import/export, image-annotation export, audit-ready GIS snapshot export, and explicit GeoJSON display workflows.
+- [x] Add automated tests covering map state behavior, AOI/geofence logic, role-based mutation guards, report generation outputs, and export safeguard enforcement.
+- [x] Restore persisted STAC reviews, annotations, floor-plan routes, AOIs, waypoint packs, and offline planning metadata as structured GIS workspace records.
+- [x] Render approved or draft persisted AOIs and floor-plan access-transition routes directly in the Earth/local GIS views without introducing real-world targeting data.
+- [x] Add region aggregation, a map legend, and a clearly labeled synthetic line-of-sight context calculation to the spatial-analysis controls.
+- [x] Create a bounded synthetic 3D local-terrain perspective that visualizes persisted AOI, route, and uncertainty context without claiming remote sensing or building-stream coverage.
+- [x] Add engagement scope approval, governed import decision, data-origin, retention, redaction profile, export manifest, and watermark persistence with auditable lifecycle events.
+- [x] Add role-aware member assignment, task review states, comments, report approval, retest sign-off, and read-only share-token workflow records.
+- [x] Add explicit protected dashboard loading, empty, and error rendering backed by a typed synthetic portfolio data source.
+- [x] Add a clear public-demo versus private-authorized deployment mode model with a visible authorization gate, data classification, and deployment-readiness checklist.
+- [x] Add a private data-onboarding control plane that describes approved organization-owned asset, cloud, identity, vulnerability, CMDB, EDR, and GIS data adapters without collecting live data in the public build.
+- [x] Add richer safe attack-surface intelligence workflows for asset criticality, ownership, business services, exposure-path hypotheses, validation queue, and evidence freshness.
+- [x] Add GIS decision-support upgrades for site/region posture, exposure-path overlays, assessment coverage gaps, work zones, and field/remote coordination using synthetic records only.
+- [x] Add private-deployment product documentation, readiness scoring, and a polished product experience that clearly distinguishes real authorized operations from the public synthetic demonstration.
+- [x] Add a campaign planner for authorized external, internal, cloud, API, mobile, wireless, physical, and red-team assessment tracks using synthetic engagements only.
+- [x] Add an asset ownership and business-service intelligence layer covering accountable teams, data classification, lifecycle, business criticality, providers, and remediation handoff.
+- [x] Add analyst-approved exposure-path validation records, evidence checkpoints, confidence transitions, and safe coverage-gap analytics tied to GIS coordination zones.
+- [x] Add a governed private data-onboarding inventory for scoped CMDB, cloud, identity, vulnerability, EDR, ticketing, and GIS adapters without live external connectivity.
+- [x] Add a client delivery portal model with report audiences, approved evidence bundles, remediation commitments, exceptions, attestations, and retest sign-off status.
+- [x] Add enterprise governance views for SSO readiness, tenancy isolation, connector review, data residency, legal hold, incident response, compliance evidence, and audit export posture.
+- [x] Improve the expanded operations workspace mobile layout so command-center panels retain readable width, horizontal tables remain usable, and the persistent navigation does not crowd the content column.
+- [x] Add an enterprise identity and tenancy readiness center for SSO/SAML, SCIM, break-glass access, session/device audit, tenant isolation, data residency, and disaster-recovery posture.
+- [x] Add a governed private integration catalog for approved read-only CMDB, cloud, identity, vulnerability, EDR, ticketing, GIS, SIEM, and webhook/API connector contracts without connecting to live systems.
+- [x] Add workflow-automation readiness for approval-gated notifications, SLA escalation, remediation reminders, retention/legal-hold reviews, and periodic control reviews without scheduling or sending external actions in the public build.
+- [x] Add a richer customer delivery portal model with branded delivery workspaces, invitation lifecycle, expiring access, audience-specific evidence review, remediation attestation, and retest closure flows.
+- [x] Add advanced GIS decision-support models for facility-layer governance, approved floor-plan change review, field/remote coordination, spatial coverage reporting, and authorized imagery change-detection planning using synthetic data only.
+- [x] Add service-impact, remediation effort, scenario, executive-trend, and portfolio forecasting models with clearly synthetic inputs and non-prescriptive business intelligence.
+- [x] Add assurance-control libraries, policy attestations, legal-hold review, data-residency reporting, compliance-evidence packs, and export-approval readiness controls.
+- [x] Add developer-facing API contract, webhook, rate-limit, observability, backup/recovery, CI/CD, accessibility, and end-to-end readiness documentation and verification artifacts.
+- [x] Add a private integration catalog with explicit adapter lifecycle, scope filter, data minimization, authentication pattern, egress policy, ownership, dependency health, and revocation readiness for every approved adapter class.
+- [x] Add automation policy controls for notification templates, SLA clocks, approval chains, escalation paths, quiet hours, notification preview, retention review, legal-hold review, and control-review cadence without running external jobs in the public build.
+- [x] Add customer delivery workflow models for invitation status, branded workspace theme, audience permissions, delivery checklist, approval chain, acknowledgement, evidence review, remediation attestation, exception expiry, and closure certification.
+- [x] Add collaboration quality-of-life controls for saved filters, command shortcuts, work queues, bulk review planning, conflict flags, handoff briefs, decision timeline, and personal analyst workbench preferences.
+- [x] Add advanced synthetic GIS planning for data-layer cataloging, site stewardship, floor-plan version comparison, imagery review plans, travel/field safety cards, spatial coverage matrix, observation quality, and zone-level work allocation.
+- [x] Add risk-intelligence models for business-service blast radius, remediation effort versus risk reduction, scenario comparison, trend projection, provider concentration, control-gap heatmap, and portfolio prioritization rationale.
+- [x] Add assurance controls for policy library, control ownership, mapping evidence, attestation cycle, exception register, legal-hold planner, data-residency matrix, privacy impact checklist, and audit pack builder.
+- [x] Add engineering quality controls for a product health dashboard, client performance budgets, accessibility checklist, API changelog, webhook contract examples, test matrix, recovery playbook, release checklist, and architecture decision records.
+- [x] Add high-polish UX refinements for first-run orientation, contextual help, keyboard command palette, responsive density controls, loading skeletons, empty-state guidance, export guardrails, and visual consistency review.
+- [x] Add a synthetic assessment campaign orchestration workspace with milestones, approvals, staffing, dependencies, budget envelope, capacity, and closure criteria.
+- [x] Add a security knowledge graph and change-intelligence workspace linking assets, identities, services, data, providers, controls, evidence, findings, owners, and synthetic change deltas.
+- [x] Add policy-as-code and control-mapping workspaces for scope, retention, redaction, delivery, connector, export, framework mapping, gap tracking, evidence requests, exceptions, and attestations.
+- [x] Add a synthetic field companion workspace for offline-safe work packs, checklist execution, QR/asset tags, observation staging, and governed evidence metadata.
+- [x] Add data-lineage explorer, evidence redaction workbench, executive risk-appetite planning, and provider/supply-chain assurance models.
+- [x] Add internationalization, high-contrast accessibility, locale/readability controls, and a private mobile-companion readiness design without collecting real field data.
+- [x] Cancelled at user request: do not define or validate a private tenant, identity provider, read-only adapter system, authorization scope, data classification, or recovery-drill owners.
+- [x] Cancelled at user request: do not add SSO/OIDC, adapter, mobile-device, or recovery-drill configuration scaffolding beyond the existing public-safe readiness design.
+- [x] Cancelled at user request: do not request credentials or run SSO, adapter, mobile-device, or recovery-drill verification against external systems.
+- [x] Add public-safe operational readiness models for stakeholder directory, RACI, SLA calendar, escalation matrix, workload capacity, decision log, and engagement retrospective.
+- [x] Add public-safe evidence and delivery controls for evidence-preview mockups, derivative-redaction manifest, report signature readiness, delivery expiry monitor, client acknowledgement, and retest closure checklist.
+- [x] Add public-safe compliance and supplier assurance artifacts for framework catalog, evidence-request register, exception expiry, policy attestation, contract-control checklist, supplier renewal review, and audit-pack index.
+- [x] Add public-safe engineering and reliability artifacts for SLO/error-budget model, monitoring dashboard design, incident timeline, runbook catalog, restore-drill worksheet, performance budget ledger, SBOM/dependency-review checklist, and release risk register.
+- [x] Add public-safe accessibility, localization, and UX artifacts for translation catalog, RTL checklist, accessibility audit checklist, usability test script, contextual glossary, onboarding tour, and role-based empty-state guidance.
+- [x] Add public-safe commercial readiness artifacts for packaging matrix, entitlement model, procurement/security questionnaire response library, privacy notice checklist, support escalation model, and customer success health score.
+- [x] Produce and verify a comprehensive professional PDF manual covering Aegis Atlas architecture, GIS, security-assessment workflows, governance, operations, deployment readiness, testing, product model, and authorized-use boundary.
+- [x] Audit every interactive control; implement real safe local behavior or clear prerequisite-disabled states; remove misleading placeholder actions; and verify desktop/mobile interaction results.
+- [x] Repair the rendered Threat Intelligence STIX export preview control so it produces a clearly labeled synthetic STIX-compatible JSON download with regression coverage.
+- [x] Complete a release-blocking rendered-control audit: eliminate every presentation-only button by implementing safe behavior, governed persistence, explicit disabled prerequisites, or removal; then verify desktop and mobile flows.
+- [x] Revise the Aegis Atlas PDF manual for Salah Elsherif and expand it with detailed project-grounded diagrams, quantitative visuals, and evidence-resource coverage; then re-verify the PDF.
+- [x] Prepare a professional handover email for Mohab Mostafa and provide a verified ZIP archive containing the complete Aegis Atlas project.
+- [x] Add the live Aegis Atlas project link to Mohab Mostafa’s handover email and repackage the final handover archive.
+- [x] Publish the complete Aegis Atlas project to the user’s GitHub account after confirming repository name, visibility, and creation approval.
+- [x] Revise Mohab Mostafa’s handover email to include both the live demonstration and public GitHub source-code repository links.
+- [x] Diagnose and repair the failed GitHub Actions quality-gate workflow, then verify a passing run on the public repository.
+- [x] Produce a complete, safe AI-powered cloud and network security project plan covering product scope, AI integration, data model, simulation workflows, architecture options, and staged implementation milestones.
+- [x] Elevate the cloud and network security plan into a sellable, product-grade blueprint with buyer problems, durable operating workflows, packaging, verification gates, and a private-deployment path rather than a presentation-only prototype.
+- [x] Expand the Cloud Aegis blueprint with high-assurance reliability objectives, failure-domain analysis, prevention, containment, recovery, testing, observability, and release-gate controls.
